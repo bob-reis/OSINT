@@ -74,3 +74,11 @@ flowchart TB
     MAN --> SN
     IA --> SN
 ```
+
+## Ferramenta mencionada no fluxo
+
+[UserSearch](https://usersearch.com/) reúne pesquisas de nomes de usuário,
+e-mails e telefones com fontes de dados premium em uma plataforma. Algumas
+pesquisas de nomes de usuário dispensam conta; o acesso completo exige uma
+conta e os dados premium são pagos. Confirme as correspondências nas fontes
+originais antes de associar perfis a uma pessoa.
